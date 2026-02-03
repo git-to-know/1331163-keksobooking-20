@@ -1,0 +1,328 @@
+@font-face {
+  font-family: "Montserrat";
+  src: url("../fonts/montserrat-v15-cyrillic-500.woff2") format("woff2"),
+  url("../fonts/montserrat-v15-cyrillic-500.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../fonts/montserrat-v15-cyrillic-700.woff2") format("woff2"),
+  url("../fonts/montserrat-v15-cyrillic-700.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../fonts/montserrat-v15-cyrillic-regular.woff2") format("woff2"),
+  url("../fonts/montserrat-v15-cyrillic-regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+.content-box-component {
+  -webkit-box-sizing: content-box;
+  box-sizing: content-box;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+
+html {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", "Arial", sans-serif;
+  background-color: #fafbfd;
+  color: #011c40;
+  margin: auto;
+  min-width: 320px;
+  display: flex;
+  flex-direction: column;
+  /*height: 100vh;*/
+}
+
+a {
+  text-decoration: none;
+}
+
+li {
+  list-style: none;
+}
+
+.header {
+  /*max-width: 1366px;*/
+  position: relative;
+  /*margin: 0 auto;*/
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0;
+  color: #011C40;
+}
+
+h3 {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+  color: #011C40;
+}
+
+p {
+  margin: 0;
+  color: #011C40;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+}
+
+.header__nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  width: 100%;
+  padding-top: 35px;
+  padding-left: 103px;
+  padding-right: 103px;
+  max-width: 1366px;
+}
+
+.nav {
+  color: white;
+}
+
+.nav__list {
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.nav__item {
+  padding-right: 33px;
+}
+
+.nav__item:last-child {
+  padding-right: 0;
+}
+
+.nav__item-link {
+  color: inherit;
+}
+
+.nav__item-link:hover,
+.nav__item-link:active {
+  color: #5a96da;
+}
+
+.main-title {
+  min-height: 650px;
+  background-color: #d9e7f4;
+  background-image: url("../img/antarctica/main1x.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  /*vertical-align: center;*/
+  margin-bottom: 120px;
+}
+
+.main-title__wrapper {
+  max-width: 1366px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  padding-right: 103px;
+  padding-left: 193px;
+  flex-direction: column;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.main-title__title {
+  margin: 0;
+  padding-bottom: 30px;
+  font-size: 54px;
+}
+
+.main-title__text {
+  margin: 0;
+  font-size: 20px;
+  color: white;
+}
+
+.description {
+  display: flex;
+  margin: 0 auto;
+  margin-bottom: 120px;
+  max-width: 1366px;
+  justify-content: center;
+}
+
+.description__wrapper {
+  padding-right: 103px;
+  padding-left: 103px;
+  display: flex;
+}
+
+.description__text {
+  display: inline;
+  padding-right: 88px;
+}
+
+.description__text-title {
+  padding-bottom: 40px;
+}
+
+.advantages {
+  min-height: 562px;
+  background-color: #d9e7f4;
+  background-image: url("../img/antarctica/advantage-pic1x.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+}
+
+.advantages__wrapper {
+  max-width: 1366px;
+  padding-right: 103px;
+  padding-left: 103px;
+  padding-top: 120px;
+  padding-bottom: 120px;
+  display: inline-block;
+  text-align: center
+}
+
+.advantages__title {
+  padding-bottom: 60px;
+}
+
+.advantages__list {
+  display: flex;
+  flex-wrap: nowrap;
+  margin: 0;
+  padding: 0;
+}
+
+.advantages__item {
+  margin-right: 40px;
+  position: relative;
+}
+
+.advantages__item:last-child {
+  margin-right: 0;
+}
+
+.advantages__card {
+  padding: 30px;
+  padding-bottom: 50px;
+  background-color: white;
+  /*margin-right: 40px;*/
+  text-align: left;
+}
+
+.advantages__icon {
+  height: 32px;
+  padding-bottom: 25px;
+  align-items: center;
+  display: flex;
+}
+
+.advantages__card-title {
+  padding-bottom: 20px;
+}
+
+.advantages__card-text {
+  font-size: 14px;
+}
+
+.advantages__card-hover {
+  display: none;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  color: white;
+  padding: 30px;
+  padding-bottom: 50px;
+  background-color: #011C40;
+  /*margin-right: 40px;*/
+  text-align: left;
+
+  flex-direction: column;
+  height: 100%;
+}
+
+.advantages__card-hover .advantages__card-title {
+  color: white;
+}
+
+.advantages__card-hover .advantages__card-text {
+  color: white;
+}
+
+.advantages__item:hover .advantages__card-hover {
+  display: flex;
+}
+
+
+.footer {
+  background-color: #011C40;
+  display: block;
+}
+
+.footer__wrapper {
+  max-width: 1366px;
+  padding-right: 103px;
+  padding-left: 103px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  display: flex;
+  margin: 0 auto;
+  justify-content: space-between;
+}
+
+.footer__nav {
+  display: flex;
+  align-items: center;
+}
+
+.footer__nav-logo {
+  display: block;
+  padding-right: 40px;
+}
+
+.footer__social {
+  display: flex;
+  align-items: center;
+}
+
+.footer__social-icon {
+  padding-right: 30px;
+}
+
+.footer__social-icon:last-child {
+  padding-right: 0;
+}
