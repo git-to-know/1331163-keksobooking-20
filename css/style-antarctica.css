@@ -464,8 +464,7 @@ p {
     display: none;
   }
 
-  .header__nav--close
-  .main-nav__toggle--open {
+  .header__nav--close .main-nav__toggle--open {
     display: flex;
   }
 

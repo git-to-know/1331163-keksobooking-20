@@ -1,3 +1,4 @@
+/*
 'use strict';
 
 var openButton = document.querySelector('.main-nav__toggle--open');
@@ -31,3 +32,21 @@ if (header) {
   };
   closeButton.addEventListener('click', closeButtonClickHandler);
 }
+*/
+
+
+const OpenMenu = {
+  data() {
+    return {
+      isActive: true,
+      hasError: false
+    }
+  },
+  methods: {
+    toggleButton() {
+      this.isActive = !this.isActive;
+    }
+  }
+}
+
+Vue.createApp(OpenMenu).mount('#headerToggle')
