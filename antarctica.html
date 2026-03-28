@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="css/normalize.css">
   <link rel="stylesheet" href="css/style-antarctica.css">
   <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
@@ -16,10 +17,11 @@
 </head>
 
 <body>
-  <header class="header">
-    <div class="header__nav">
+  <header id="headerToggle" class="header">\
+    <div class="header__nav" :class="{ 'header__nav--close': isActive, 'header__nav--show': !isActive }">
       <a class="logo" href="">
-        <img class="logo__img" src="img/antarctica/logo.svg" alt="Логотип Антарктика">
+        <img class="logo__img logo__img--white" src="img/antarctica/logo.svg" alt="Логотип Антарктика">
+        <img class="logo__img logo__img--blue" src="img/antarctica/logo-blue.svg" alt="Логотип Антарктика">
       </a>
       <nav class="nav">
         <ul class="nav__list">
@@ -37,6 +39,12 @@
           </li>
         </ul>
       </nav>
+      <button class="main-nav__toggle main-nav__toggle--close" type="button" @click="toggleButton">
+        <img class="main-nav__icon-close" src="img/antarctica/menu.svg" alt="Закрыть меню">
+      </button>
+      <button class="main-nav__toggle main-nav__toggle--open" type="button" @click="toggleButton">
+        <img class="main-nav__icon-menu" src="img/antarctica/menu-close.svg" alt="Открыть меню">
+      </button>
     </div>
 
   </header>
@@ -51,7 +59,7 @@
     <section id="cruises" class="description">
       <div class="description__wrapper">
         <div class="description__text">
-          <h2 class="description__text-title">Путешествие на край Земли</h2>
+          <h2 class="description__text-title">Путешествие на&nbsp;край Земли</h2>
           <p class="description__text-text">Это волшебное путешествие поможет вам познакомиться поближе с удивительным миром Антарктики. Наш круизный лайнер отвезет вас на край Земли, где вы сможете увидеть: ледяные айсберги, несколько видов пингвинов, китов, морских котиков и многое другое.</p>
         </div>
         <div class="description__picture">
@@ -170,8 +178,7 @@
       </ul>
     </div>
   </footer>
-
+  <script src="js/vue.global.js"></script>
+  <script src="js/antarctica-menu.js"></script>
 </body>
-
-
 </html>
